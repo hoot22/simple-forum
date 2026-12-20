@@ -65,7 +65,7 @@
 
 ### 环境要求
 
-- Node.js 18 及以上（推荐 20 LTS）
+- Node.js 22.13 及以上
 - pnpm
 - Cloudflare 账号（仅本地开发也需要 `wrangler login`，用于创建和使用本地 D1）
 
@@ -304,14 +304,7 @@ pnpm test
 
 ## 贡献
 
-欢迎提 Issue 与 Pull Request。提交前请执行：
-
-```bash
-pnpm typecheck
-pnpm test
-```
-
-请保持现有分工：路由薄、规则在服务层、存储通过接口访问；同一规则只保留一处实现。
+详见[CONTRIBUTING](CONTRIBUTING.md)
 
 ## 许可与第三方资源
 
